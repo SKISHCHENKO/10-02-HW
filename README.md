@@ -56,6 +56,6 @@ HAproxy должен балансировать только тот http-тра�
 ![Задание 2](https://github.com/SKISHCHENKO/10-02-HW/blob/main/img/haproxy_task2_3.png)
 
 
-[haproxy_task1.cfg](https://github.com/SKISHCHENKO/10-02-HW/blob/main/files/haproxy_task2.cfg)
+[haproxy_task2.cfg](https://github.com/SKISHCHENKO/10-02-HW/blob/main/files/haproxy_task2.cfg)
 
 
