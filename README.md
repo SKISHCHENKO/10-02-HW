@@ -33,12 +33,12 @@
 
 ## Решение 1
 
-![Задание 1](https://github.com/SKISHCHENKO/9-02-hw/blob/main/img/haproxy_task1_1.png)
+![Задание 1](https://github.com/SKISHCHENKO/10-02-HW/blob/main/img/haproxy_task1_1.png)
 
-![Задание 1](https://github.com/SKISHCHENKO/9-02-hw/blob/main/img/haproxy_task1_2.png)
+![Задание 1](https://github.com/SKISHCHENKO/10-02-HW/blob/main/img/haproxy_task1_2.png)
 
 
-[haproxy_task1.cfg](https://github.com/SKISHCHENKO/9-02-hw/blob/main/files/haproxy_task1.cfg)
+[haproxy_task1.cfg](https://github.com/SKISHCHENKO/10-02-HW/blob/main/files/haproxy_task1.cfg)
 
 ## Задание 2  
 
@@ -49,13 +49,13 @@ HAproxy должен балансировать только тот http-тра�
 
 ## Решение 2
 
-![Задание 2](https://github.com/SKISHCHENKO/9-02-hw/blob/main/img/haproxy_task2_1.png)
+![Задание 2](https://github.com/SKISHCHENKO/10-02-HW/blob/main/img/haproxy_task2_1.png)
 
-![Задание 2](https://github.com/SKISHCHENKO/9-02-hw/blob/main/img/haproxy_task2_2.png)
+![Задание 2](https://github.com/SKISHCHENKO/10-02-HW/blob/main/img/haproxy_task2_2.png)
 
-![Задание 2](https://github.com/SKISHCHENKO/9-02-hw/blob/main/img/haproxy_task2_3.png)
+![Задание 2](https://github.com/SKISHCHENKO/10-02-HW/blob/main/img/haproxy_task2_3.png)
 
 
-[haproxy_task1.cfg](https://github.com/SKISHCHENKO/9-02-hw/blob/main/files/haproxy_task2.cfg)
+[haproxy_task1.cfg](https://github.com/SKISHCHENKO/10-02-HW/blob/main/files/haproxy_task2.cfg)
 
 
